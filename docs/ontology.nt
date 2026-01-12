@@ -1,0 +1,203 @@
+<https://w3id.org/rao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/rao> <http://creativecommons.org/ns#license> <https://creativecommons.org/licenses/by-nc-sa/4.0/> .
+<https://w3id.org/rao> <http://purl.org/dc/terms/creator> "Yanfeng Shu" .
+<https://w3id.org/rao> <http://purl.org/dc/terms/description> "An ontology to model an AI-DT system for anomaly detection in robot arms." .
+<https://w3id.org/rao> <http://purl.org/dc/terms/title> "The Robot Arm use case Ontology (RAO)" .
+<https://w3id.org/rao> <http://purl.org/vocab/vann/preferredNamespacePrefix> "rao" .
+<https://w3id.org/rao> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/rao#" .
+<https://w3id.org/rao> <http://www.w3.org/2002/07/owl#versionInfo> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://creativecommons.org/ns#license
+<http://creativecommons.org/ns#license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/ns/sosa/Actuator
+<http://www.w3.org/ns/sosa/Actuator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.w3.org/ns/sosa/Sensor
+<http://www.w3.org/ns/sosa/Sensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.w3.org/ns/ssn/System
+<http://www.w3.org/ns/ssn/System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.w3.org/ns/ssn/systems/Condition
+<http://www.w3.org/ns/ssn/systems/Condition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.w3.org/ns/ssn/systems/SystemProperty
+<http://www.w3.org/ns/ssn/systems/SystemProperty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://w3id.org/ado#DataTransformation
+<https://w3id.org/ado#DataTransformation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://w3id.org/ado#DataTransformationStep
+<https://w3id.org/ado#DataTransformationStep> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://w3id.org/rao#DataAggregationStep
+<https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ado#DataTransformationStep> .
+<https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#SKTransformationStep> .
+<https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#comment> "A step which specifies the data aggregation activity." .
+<https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#label> "Data Aggregation Step" .
+# 
+# https://w3id.org/rao#DataAggretation
+<https://w3id.org/rao#DataAggretation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ado#DataTransformation> .
+<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#SKTransformation> .
+<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#comment> "Data aggregation (e.g., downsampling)." .
+<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#label> "Data Aggregation" .
+# 
+# https://w3id.org/rao#DynamicTorque
+<https://w3id.org/rao#DynamicTorque> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#DynamicTorque> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/systems/SystemProperty> .
+<https://w3id.org/rao#DynamicTorque> <http://www.w3.org/2000/01/rdf-schema#comment> "A twisting force that changes over time." .
+<https://w3id.org/rao#DynamicTorque> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#DynamicTorque> <http://www.w3.org/2000/01/rdf-schema#label> "Dynamic Torque" .
+# 
+# https://w3id.org/rao#EEF
+<https://w3id.org/rao#EEF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#EEF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/System> .
+<https://w3id.org/rao#EEF> <http://www.w3.org/2000/01/rdf-schema#comment> "End-effector (the point of interaction with environment)" .
+<https://w3id.org/rao#EEF> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#EEF> <http://www.w3.org/2000/01/rdf-schema#label> "End Effector" .
+# 
+# https://w3id.org/rao#IMU
+<https://w3id.org/rao#IMU> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#IMU> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Sensor> .
+<https://w3id.org/rao#IMU> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#Mocap> .
+<https://w3id.org/rao#IMU> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#Motor> .
+<https://w3id.org/rao#IMU> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#TempLogger> .
+<https://w3id.org/rao#IMU> <http://www.w3.org/2000/01/rdf-schema#comment> "Inertial Measurement Unit (IMU)" .
+<https://w3id.org/rao#IMU> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#IMU> <http://www.w3.org/2000/01/rdf-schema#label> "IMU" .
+# 
+# https://w3id.org/rao#Joint
+<https://w3id.org/rao#Joint> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#Joint> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/System> .
+<https://w3id.org/rao#Joint> <http://www.w3.org/2000/01/rdf-schema#comment> "A structure where two parts are fitted together." .
+<https://w3id.org/rao#Joint> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#Joint> <http://www.w3.org/2000/01/rdf-schema#label> "Joint" .
+# 
+# https://w3id.org/rao#LLSHT1
+<https://w3id.org/rao#LLSHT1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#LLSHT1> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/rao#Motor> .
+<https://w3id.org/rao#LLSHT1> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#LLSST1> .
+<https://w3id.org/rao#LLSHT1> <http://www.w3.org/2000/01/rdf-schema#comment> "HT1 motor" .
+<https://w3id.org/rao#LLSHT1> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#LLSHT1> <http://www.w3.org/2000/01/rdf-schema#label> "LLS HT1" .
+# 
+# https://w3id.org/rao#LLSST1
+<https://w3id.org/rao#LLSST1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#LLSST1> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/rao#Motor> .
+<https://w3id.org/rao#LLSST1> <http://www.w3.org/2000/01/rdf-schema#comment> "ST1 motor" .
+<https://w3id.org/rao#LLSST1> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#LLSST1> <http://www.w3.org/2000/01/rdf-schema#label> "LLS ST1" .
+# 
+# https://w3id.org/rao#Mocap
+<https://w3id.org/rao#Mocap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#Mocap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Sensor> .
+<https://w3id.org/rao#Mocap> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#Motor> .
+<https://w3id.org/rao#Mocap> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#TempLogger> .
+<https://w3id.org/rao#Mocap> <http://www.w3.org/2000/01/rdf-schema#comment> "A motion capture system" .
+<https://w3id.org/rao#Mocap> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#Mocap> <http://www.w3.org/2000/01/rdf-schema#label> "Mocap" .
+# 
+# https://w3id.org/rao#Motor
+<https://w3id.org/rao#Motor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#Motor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Actuator> .
+<https://w3id.org/rao#Motor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Sensor> .
+<https://w3id.org/rao#Motor> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#TempLogger> .
+<https://w3id.org/rao#Motor> <http://www.w3.org/2000/01/rdf-schema#comment> "Smart servo" .
+<https://w3id.org/rao#Motor> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#Motor> <http://www.w3.org/2000/01/rdf-schema#label> "Motor" .
+# 
+# https://w3id.org/rao#RobotArm
+<https://w3id.org/rao#RobotArm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#RobotArm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/System> .
+<https://w3id.org/rao#RobotArm> <http://www.w3.org/2000/01/rdf-schema#comment> "A programmable mechanical device that mimics a human arm." .
+<https://w3id.org/rao#RobotArm> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#RobotArm> <http://www.w3.org/2000/01/rdf-schema#label> "Robot Arm" .
+# 
+# https://w3id.org/rao#SKTransformation
+<https://w3id.org/rao#SKTransformation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#SKTransformation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ado#DataTransformation> .
+<https://w3id.org/rao#SKTransformation> <http://www.w3.org/2000/01/rdf-schema#comment> "Coordinate transformation and homogeneous transformation (forward kinematics)." .
+<https://w3id.org/rao#SKTransformation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#SKTransformation> <http://www.w3.org/2000/01/rdf-schema#label> "Spatial Kinematics Transformation" .
+# 
+# https://w3id.org/rao#SKTransformationStep
+<https://w3id.org/rao#SKTransformationStep> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#SKTransformationStep> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ado#DataTransformationStep> .
+<https://w3id.org/rao#SKTransformationStep> <http://www.w3.org/2000/01/rdf-schema#comment> "A step which specifies the spatial and kinematics transforamtion step." .
+<https://w3id.org/rao#SKTransformationStep> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#SKTransformationStep> <http://www.w3.org/2000/01/rdf-schema#label> "Spatial Kinematics Transformation Step" .
+# 
+# https://w3id.org/rao#SpeedNoLoad
+<https://w3id.org/rao#SpeedNoLoad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#SpeedNoLoad> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/systems/SystemProperty> .
+<https://w3id.org/rao#SpeedNoLoad> <http://www.w3.org/2000/01/rdf-schema#comment> "The rotation speed of a motor, engine, or tool when it has no load attached." .
+<https://w3id.org/rao#SpeedNoLoad> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#SpeedNoLoad> <http://www.w3.org/2000/01/rdf-schema#label> "Speed No Load" .
+# 
+# https://w3id.org/rao#StaticTorque
+<https://w3id.org/rao#StaticTorque> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#StaticTorque> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/systems/SystemProperty> .
+<https://w3id.org/rao#StaticTorque> <http://www.w3.org/2000/01/rdf-schema#comment> "A twisting force that is applied to a stationary object and does not cause it to rotate." .
+<https://w3id.org/rao#StaticTorque> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#StaticTorque> <http://www.w3.org/2000/01/rdf-schema#label> "Static Torque" .
+# 
+# https://w3id.org/rao#TempLogger
+<https://w3id.org/rao#TempLogger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#TempLogger> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Sensor> .
+<https://w3id.org/rao#TempLogger> <http://www.w3.org/2000/01/rdf-schema#comment> "Tempture sensor" .
+<https://w3id.org/rao#TempLogger> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#TempLogger> <http://www.w3.org/2000/01/rdf-schema#label> "Temp Logger" .
+# 
+# https://w3id.org/rao#TemperatureCondition
+<https://w3id.org/rao#TemperatureCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#TemperatureCondition> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/systems/Condition> .
+<https://w3id.org/rao#TemperatureCondition> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#VoltageCondition> .
+<https://w3id.org/rao#TemperatureCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "The temperature condition under which the sensor works." .
+<https://w3id.org/rao#TemperatureCondition> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/https/w3id.org/rao#> .
+<https://w3id.org/rao#TemperatureCondition> <http://www.w3.org/2000/01/rdf-schema#label> "Temperature Condition" .
+# 
+# https://w3id.org/rao#VoltageCondition
+<https://w3id.org/rao#VoltageCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#VoltageCondition> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/ssn/systems/Condition> .
+<https://w3id.org/rao#VoltageCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "The voltage condition under which the sensor works." .
+<https://w3id.org/rao#VoltageCondition> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#VoltageCondition> <http://www.w3.org/2000/01/rdf-schema#label> "Voltage Condition" .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

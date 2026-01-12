@@ -1,0 +1,815 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "undefined" ],
+    "baseIris" : [ "http://www.w3.org/ns/ssn", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "https://w3id.org/rao", "http://www.w3.org/ns/sosa", "https://w3id.org/ado", "http://www.w3.org/ns/ssn/systems" ],
+    "title" : {
+      "undefined" : "The Robot Arm use case Ontology (RAO)"
+    },
+    "iri" : "https://w3id.org/rao",
+    "version" : "1.0",
+    "author" : [ "Yanfeng Shu" ],
+    "description" : {
+      "undefined" : "An ontology to model an AI-DT system for anomaly detection in robot arms."
+    },
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "type" : "iri"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Yanfeng Shu",
+        "type" : "label"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "rao",
+        "type" : "label"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.0",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "undefined",
+        "value" : "The Robot Arm use case Ontology (RAO)",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "https://w3id.org/rao#TempLogger",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "TempLogger",
+      "undefined" : "Temp Logger"
+    },
+    "comment" : {
+      "undefined" : "Tempture sensor"
+    },
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://w3id.org/ado#DataTransformationStep",
+    "baseIri" : "https://w3id.org/ado",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DataTransformationStep"
+    },
+    "subClasses" : [ "3", "4" ],
+    "attributes" : [ "external" ],
+    "id" : "2"
+  }, {
+    "iri" : "https://w3id.org/rao#LLSHT1",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "LLSHT1",
+      "undefined" : "LLS HT1"
+    },
+    "comment" : {
+      "undefined" : "HT1 motor"
+    },
+    "id" : "5",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/sosa/Actuator",
+    "baseIri" : "http://www.w3.org/ns/sosa",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Actuator"
+    },
+    "subClasses" : [ "6" ],
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "https://w3id.org/rao#DynamicTorque",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "DynamicTorque",
+      "undefined" : "Dynamic Torque"
+    },
+    "comment" : {
+      "undefined" : "A twisting force that changes over time."
+    },
+    "id" : "8",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/ssn/systems/Condition",
+    "baseIri" : "http://www.w3.org/ns/ssn/systems",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Condition"
+    },
+    "subClasses" : [ "11", "12" ],
+    "attributes" : [ "external" ],
+    "id" : "10"
+  }, {
+    "iri" : "https://w3id.org/rao#Motor",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Motor",
+      "undefined" : "Motor"
+    },
+    "subClasses" : [ "5", "13" ],
+    "comment" : {
+      "undefined" : "Smart servo"
+    },
+    "id" : "6",
+    "superClasses" : [ "1", "7" ]
+  }, {
+    "iri" : "https://w3id.org/rao#SpeedNoLoad",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SpeedNoLoad",
+      "undefined" : "Speed No Load"
+    },
+    "comment" : {
+      "undefined" : "The rotation speed of a motor, engine, or tool when it has no load attached."
+    },
+    "id" : "14",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "https://w3id.org/rao#VoltageCondition",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "VoltageCondition",
+      "undefined" : "Voltage Condition"
+    },
+    "comment" : {
+      "undefined" : "The voltage condition under which the sensor works."
+    },
+    "id" : "11",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "https://w3id.org/rao#Mocap",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Mocap",
+      "undefined" : "Mocap"
+    },
+    "comment" : {
+      "undefined" : "A motion capture system"
+    },
+    "id" : "27",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://w3id.org/rao#DataAggregationStep",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "DataAggregationStep",
+      "undefined" : "Data Aggregation Step"
+    },
+    "comment" : {
+      "undefined" : "A step which specifies the data aggregation activity."
+    },
+    "id" : "3",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/ssn/systems/SystemProperty",
+    "baseIri" : "http://www.w3.org/ns/ssn/systems",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SystemProperty"
+    },
+    "subClasses" : [ "14", "8", "23" ],
+    "attributes" : [ "external" ],
+    "id" : "9"
+  }, {
+    "iri" : "https://w3id.org/rao#StaticTorque",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "StaticTorque",
+      "undefined" : "Static Torque"
+    },
+    "comment" : {
+      "undefined" : "A twisting force that is applied to a stationary object and does not cause it to rotate."
+    },
+    "id" : "23",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "https://w3id.org/ado#DataTransformation",
+    "baseIri" : "https://w3id.org/ado",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DataTransformation"
+    },
+    "subClasses" : [ "21", "16" ],
+    "attributes" : [ "external" ],
+    "id" : "17"
+  }, {
+    "iri" : "https://w3id.org/rao#SKTransformationStep",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SKTransformationStep",
+      "undefined" : "Spatial Kinematics Transformation Step"
+    },
+    "comment" : {
+      "undefined" : "A step which specifies the spatial and kinematics transforamtion step."
+    },
+    "id" : "4",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "https://w3id.org/rao#RobotArm",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RobotArm",
+      "undefined" : "Robot Arm"
+    },
+    "comment" : {
+      "undefined" : "A programmable mechanical device that mimics a human arm."
+    },
+    "id" : "37",
+    "superClasses" : [ "35" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/ssn/System",
+    "baseIri" : "http://www.w3.org/ns/ssn",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "System"
+    },
+    "subClasses" : [ "37", "34", "40" ],
+    "attributes" : [ "external" ],
+    "id" : "35"
+  }, {
+    "iri" : "https://w3id.org/rao#IMU",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "IMU",
+      "undefined" : "IMU"
+    },
+    "comment" : {
+      "undefined" : "Inertial Measurement Unit (IMU)"
+    },
+    "id" : "29",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://w3id.org/rao#Joint",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Joint",
+      "undefined" : "Joint"
+    },
+    "comment" : {
+      "undefined" : "A structure where two parts are fitted together."
+    },
+    "id" : "40",
+    "superClasses" : [ "35" ]
+  }, {
+    "iri" : "https://w3id.org/rao#SKTransformation",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SKTransformation",
+      "undefined" : "Spatial Kinematics Transformation"
+    },
+    "comment" : {
+      "undefined" : "Coordinate transformation and homogeneous transformation (forward kinematics)."
+    },
+    "id" : "21",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/sosa/Sensor",
+    "baseIri" : "http://www.w3.org/ns/sosa",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Sensor"
+    },
+    "subClasses" : [ "6", "0", "29", "27" ],
+    "attributes" : [ "external" ],
+    "id" : "1"
+  }, {
+    "iri" : "https://w3id.org/rao#LLSST1",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "LLSST1",
+      "undefined" : "LLS ST1"
+    },
+    "comment" : {
+      "undefined" : "ST1 motor"
+    },
+    "id" : "13",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "https://w3id.org/rao#DataAggretation",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "DataAggretation",
+      "undefined" : "Data Aggregation"
+    },
+    "comment" : {
+      "undefined" : "Data aggregation (e.g., downsampling)."
+    },
+    "id" : "16",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "https://w3id.org/rao#TemperatureCondition",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/https/w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "TemperatureCondition",
+      "undefined" : "Temperature Condition"
+    },
+    "comment" : {
+      "undefined" : "The temperature condition under which the sensor works."
+    },
+    "id" : "12",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "https://w3id.org/rao#EEF",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EEF",
+      "undefined" : "End Effector"
+    },
+    "comment" : {
+      "undefined" : "End-effector (the point of interaction with environment)"
+    },
+    "id" : "34",
+    "superClasses" : [ "35" ]
+  } ],
+  "property" : [ {
+    "id" : "15",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "20",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "24",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "32",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "36",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "41",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "44",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "45",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "46",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "47",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "48",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "49",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "50",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "51",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "52",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "53",
+    "type" : "owl:disjointWith"
+  } ],
+  "propertyAttribute" : [ {
+    "range" : "17",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "15"
+  }, {
+    "range" : "9",
+    "domain" : "8",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "18"
+  }, {
+    "range" : "9",
+    "domain" : "14",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "19"
+  }, {
+    "range" : "17",
+    "domain" : "21",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "20"
+  }, {
+    "range" : "9",
+    "domain" : "23",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "22"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "24"
+  }, {
+    "range" : "1",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "25"
+  }, {
+    "range" : "1",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "26"
+  }, {
+    "range" : "1",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "28"
+  }, {
+    "range" : "6",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "30"
+  }, {
+    "range" : "10",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "31"
+  }, {
+    "range" : "6",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "32"
+  }, {
+    "range" : "35",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "33"
+  }, {
+    "range" : "35",
+    "domain" : "37",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "36"
+  }, {
+    "range" : "10",
+    "domain" : "11",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "38"
+  }, {
+    "range" : "35",
+    "domain" : "40",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "39"
+  }, {
+    "range" : "2",
+    "domain" : "3",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "41"
+  }, {
+    "range" : "7",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "42"
+  }, {
+    "range" : "2",
+    "domain" : "4",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "43"
+  }, {
+    "range" : "27",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "44"
+  }, {
+    "range" : "0",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "45"
+  }, {
+    "range" : "6",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "46"
+  }, {
+    "range" : "13",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "47"
+  }, {
+    "range" : "0",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "48"
+  }, {
+    "range" : "6",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "49"
+  }, {
+    "range" : "0",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "50"
+  }, {
+    "range" : "11",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "51"
+  }, {
+    "range" : "4",
+    "domain" : "3",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "52"
+  }, {
+    "range" : "21",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "53"
+  } ]
+}

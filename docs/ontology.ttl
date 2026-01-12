@@ -1,0 +1,233 @@
+@prefix : <https://w3id.org/rao#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://w3id.org/rao#> .
+
+<https://w3id.org/rao> rdf:type owl:Ontology ;
+                        <http://creativecommons.org/ns#license> <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
+                        <http://purl.org/dc/terms/creator> "Yanfeng Shu" ;
+                        <http://purl.org/dc/terms/description> "An ontology to model an AI-DT system for anomaly detection in robot arms." ;
+                        <http://purl.org/dc/terms/title> "The Robot Arm use case Ontology (RAO)" ;
+                        <http://purl.org/vocab/vann/preferredNamespacePrefix> "rao" ;
+                        <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/rao#" ;
+                        owl:versionInfo 1.0 .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://creativecommons.org/ns#license
+<http://creativecommons.org/ns#license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.w3.org/ns/sosa/Actuator
+<http://www.w3.org/ns/sosa/Actuator> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/sosa/Sensor
+<http://www.w3.org/ns/sosa/Sensor> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/ssn/System
+<http://www.w3.org/ns/ssn/System> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/ssn/systems/Condition
+<http://www.w3.org/ns/ssn/systems/Condition> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/ssn/systems/SystemProperty
+<http://www.w3.org/ns/ssn/systems/SystemProperty> rdf:type owl:Class .
+
+
+###  https://w3id.org/ado#DataTransformation
+<https://w3id.org/ado#DataTransformation> rdf:type owl:Class .
+
+
+###  https://w3id.org/ado#DataTransformationStep
+<https://w3id.org/ado#DataTransformationStep> rdf:type owl:Class .
+
+
+###  https://w3id.org/rao#DataAggregationStep
+:DataAggregationStep rdf:type owl:Class ;
+                     rdfs:subClassOf <https://w3id.org/ado#DataTransformationStep> ;
+                     owl:disjointWith :SKTransformationStep ;
+                     rdfs:comment "A step which specifies the data aggregation activity." ;
+                     rdfs:isDefinedBy : ;
+                     rdfs:label "Data Aggregation Step" .
+
+
+###  https://w3id.org/rao#DataAggretation
+:DataAggretation rdf:type owl:Class ;
+                 rdfs:subClassOf <https://w3id.org/ado#DataTransformation> ;
+                 owl:disjointWith :SKTransformation ;
+                 rdfs:comment "Data aggregation (e.g., downsampling)." ;
+                 rdfs:isDefinedBy : ;
+                 rdfs:label "Data Aggregation" .
+
+
+###  https://w3id.org/rao#DynamicTorque
+:DynamicTorque rdf:type owl:Class ;
+               rdfs:subClassOf <http://www.w3.org/ns/ssn/systems/SystemProperty> ;
+               rdfs:comment "A twisting force that changes over time." ;
+               rdfs:isDefinedBy : ;
+               rdfs:label "Dynamic Torque" .
+
+
+###  https://w3id.org/rao#EEF
+:EEF rdf:type owl:Class ;
+     rdfs:subClassOf <http://www.w3.org/ns/ssn/System> ;
+     rdfs:comment "End-effector (the point of interaction with environment)" ;
+     rdfs:isDefinedBy : ;
+     rdfs:label "End Effector" .
+
+
+###  https://w3id.org/rao#IMU
+:IMU rdf:type owl:Class ;
+     rdfs:subClassOf <http://www.w3.org/ns/sosa/Sensor> ;
+     owl:disjointWith :Mocap ,
+                      :Motor ,
+                      :TempLogger ;
+     rdfs:comment "Inertial Measurement Unit (IMU)" ;
+     rdfs:isDefinedBy : ;
+     rdfs:label "IMU" .
+
+
+###  https://w3id.org/rao#Joint
+:Joint rdf:type owl:Class ;
+       rdfs:subClassOf <http://www.w3.org/ns/ssn/System> ;
+       rdfs:comment "A structure where two parts are fitted together." ;
+       rdfs:isDefinedBy : ;
+       rdfs:label "Joint" .
+
+
+###  https://w3id.org/rao#LLSHT1
+:LLSHT1 rdf:type owl:Class ;
+        rdfs:subClassOf :Motor ;
+        owl:disjointWith :LLSST1 ;
+        rdfs:comment "HT1 motor" ;
+        rdfs:isDefinedBy : ;
+        rdfs:label "LLS HT1" .
+
+
+###  https://w3id.org/rao#LLSST1
+:LLSST1 rdf:type owl:Class ;
+        rdfs:subClassOf :Motor ;
+        rdfs:comment "ST1 motor" ;
+        rdfs:isDefinedBy : ;
+        rdfs:label "LLS ST1" .
+
+
+###  https://w3id.org/rao#Mocap
+:Mocap rdf:type owl:Class ;
+       rdfs:subClassOf <http://www.w3.org/ns/sosa/Sensor> ;
+       owl:disjointWith :Motor ,
+                        :TempLogger ;
+       rdfs:comment "A motion capture system" ;
+       rdfs:isDefinedBy : ;
+       rdfs:label "Mocap" .
+
+
+###  https://w3id.org/rao#Motor
+:Motor rdf:type owl:Class ;
+       rdfs:subClassOf <http://www.w3.org/ns/sosa/Actuator> ,
+                       <http://www.w3.org/ns/sosa/Sensor> ;
+       owl:disjointWith :TempLogger ;
+       rdfs:comment "Smart servo" ;
+       rdfs:isDefinedBy : ;
+       rdfs:label "Motor" .
+
+
+###  https://w3id.org/rao#RobotArm
+:RobotArm rdf:type owl:Class ;
+          rdfs:subClassOf <http://www.w3.org/ns/ssn/System> ;
+          rdfs:comment "A programmable mechanical device that mimics a human arm." ;
+          rdfs:isDefinedBy : ;
+          rdfs:label "Robot Arm" .
+
+
+###  https://w3id.org/rao#SKTransformation
+:SKTransformation rdf:type owl:Class ;
+                  rdfs:subClassOf <https://w3id.org/ado#DataTransformation> ;
+                  rdfs:comment "Coordinate transformation and homogeneous transformation (forward kinematics)." ;
+                  rdfs:isDefinedBy : ;
+                  rdfs:label "Spatial Kinematics Transformation" .
+
+
+###  https://w3id.org/rao#SKTransformationStep
+:SKTransformationStep rdf:type owl:Class ;
+                      rdfs:subClassOf <https://w3id.org/ado#DataTransformationStep> ;
+                      rdfs:comment "A step which specifies the spatial and kinematics transforamtion step." ;
+                      rdfs:isDefinedBy : ;
+                      rdfs:label "Spatial Kinematics Transformation Step" .
+
+
+###  https://w3id.org/rao#SpeedNoLoad
+:SpeedNoLoad rdf:type owl:Class ;
+             rdfs:subClassOf <http://www.w3.org/ns/ssn/systems/SystemProperty> ;
+             rdfs:comment "The rotation speed of a motor, engine, or tool when it has no load attached." ;
+             rdfs:isDefinedBy : ;
+             rdfs:label "Speed No Load" .
+
+
+###  https://w3id.org/rao#StaticTorque
+:StaticTorque rdf:type owl:Class ;
+              rdfs:subClassOf <http://www.w3.org/ns/ssn/systems/SystemProperty> ;
+              rdfs:comment "A twisting force that is applied to a stationary object and does not cause it to rotate." ;
+              rdfs:isDefinedBy : ;
+              rdfs:label "Static Torque" .
+
+
+###  https://w3id.org/rao#TempLogger
+:TempLogger rdf:type owl:Class ;
+            rdfs:subClassOf <http://www.w3.org/ns/sosa/Sensor> ;
+            rdfs:comment "Tempture sensor" ;
+            rdfs:isDefinedBy : ;
+            rdfs:label "Temp Logger" .
+
+
+###  https://w3id.org/rao#TemperatureCondition
+:TemperatureCondition rdf:type owl:Class ;
+                      rdfs:subClassOf <http://www.w3.org/ns/ssn/systems/Condition> ;
+                      owl:disjointWith :VoltageCondition ;
+                      rdfs:comment "The temperature condition under which the sensor works." ;
+                      rdfs:isDefinedBy <https://w3id.org/https/w3id.org/rao#> ;
+                      rdfs:label "Temperature Condition" .
+
+
+###  https://w3id.org/rao#VoltageCondition
+:VoltageCondition rdf:type owl:Class ;
+                  rdfs:subClassOf <http://www.w3.org/ns/ssn/systems/Condition> ;
+                  rdfs:comment "The voltage condition under which the sensor works." ;
+                  rdfs:isDefinedBy : ;
+                  rdfs:label "Voltage Condition" .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

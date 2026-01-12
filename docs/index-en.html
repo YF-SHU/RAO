@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="resources/primer.css" media="screen"/>
+<link rel="stylesheet" href="resources/rec.css" media="screen"/>
+<link rel="stylesheet" href="resources/extra.css" media="screen"/>
+<link rel="stylesheet" href="resources/owl.css" media="screen"/>
+<link rel="stylesheet" href="resources/dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" href="resources/light.css" media="(prefers-color-scheme: light)"/>
+<link rel="stylesheet" href="resources/slider.css" media="screen"/>
+<meta name="color-scheme" content="dark light">
+<script type="module" src="resources/dark-mode-toggle.mjs"></script><div class="darkmode">
+	<dark-mode-toggle class="slider"></dark-mode-toggle>
+</div>
+ <title>The Robot Arm use case Ontology (RAO)</title>
+
+
+<!-- SCHEMA.ORG METADATA -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/rao#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/rao#","name":"The Robot Arm use case Ontology (RAO)", "headline":"Document describing the ontology https://w3id.org/rao#", "dateReleased":"Tue Jan 13 08:56:28 AEDT 2026", "version":"1.0", "license":"https://creativecommons.org/licenses/by-nc-sa/4.0/", "author":[{"@type":"Person","name":"Yanfeng Shu"}]}</script>
+
+<script src="resources/jquery.js"></script> 
+<script src="resources/marked.min.js"></script> 
+    <script> 
+function loadHash() {
+  jQuery(".markdown").each(function(el){jQuery(this).after(marked.parse(jQuery(this).text())).remove()});
+	var hash = location.hash;
+	if($(hash).offset()!=null){
+	  $('html, body').animate({scrollTop: $(hash).offset().top}, 0);
+}
+	loadTOC();
+}
+function loadTOC(){
+	//process toc dynamically
+	  var t='<h2>Table of contents</h2><ul>';i = 1;j=0;
+	  jQuery(".list").each(function(){
+		if(jQuery(this).is('h2')){
+			if(j>0){
+				t+='</ul>';
+				j=0;
+			}
+			t+= '<li>'+i+'. <a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+			i++;
+		}
+		if(jQuery(this).is('h3')){
+			if(j==0){
+				t+='<ul>';
+			}
+			j++;
+			t+= '<li>'+(i-1)+'.'+j+'. '+'<a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+		}
+	  });
+	  t+='</ul>';
+	  $("#toc").html(t); 
+}
+$(function(){
+    loadHash();
+}); $.fn.ignore = function(sel){
+        return this.clone().find(sel||">*").remove().end();
+ }; 
+   </script> 
+  </head> 
+
+<body>
+<div class="container">
+<div class="head">
+<div style="float:right">language <a href="index-en.html"><b>en</b></a> </div>
+<h1>The Robot Arm use case Ontology (RAO)</h1>
+
+
+<dl>
+<dt>Latest version:</dt>
+<dd><a href="https://w3id.org/rao#">https://w3id.org/rao#</a></dd>
+<dt>Revision:</dt>
+<dd>1.0</dd>
+<dt>Authors:</dt>
+<dd>Yanfeng Shu</dd>
+
+<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by_nc_sa/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by-nc-sa/4.0/" /></a>
+</dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
+<dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
+<dd>Yanfeng Shu. The Robot Arm use case Ontology (RAO). Revision: 1.0.</dd>
+</dl>
+
+<hr/>
+</div>
+<div class="status">
+<div>
+<span>Ontology Specification Draft</span>
+</div>
+</div><div id="toc"></div>  
+
+<!--OVERVIEW SECTION-->
+    <div id="overview"><h2 id="overv" class="list">The Robot Arm use case Ontology (RAO): Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+This ontology has the following classes and properties.</span>
+<h4>Classes</h4>
+<ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#DataAggretation" title="https://w3id.org/rao#DataAggretation">Data Aggregation</a>
+   </li>
+   <li>
+      <a href="#DataAggregationStep" title="https://w3id.org/rao#DataAggregationStep">Data Aggregation Step</a>
+   </li>
+   <li>
+      <a href="#DynamicTorque" title="https://w3id.org/rao#DynamicTorque">Dynamic Torque</a>
+   </li>
+   <li>
+      <a href="#EEF" title="https://w3id.org/rao#EEF">End Effector</a>
+   </li>
+   <li>
+      <a href="#IMU" title="https://w3id.org/rao#IMU">IMU</a>
+   </li>
+   <li>
+      <a href="#Joint" title="https://w3id.org/rao#Joint">Joint</a>
+   </li>
+   <li>
+      <a href="#LLSHT1" title="https://w3id.org/rao#LLSHT1">LLS HT1</a>
+   </li>
+   <li>
+      <a href="#LLSST1" title="https://w3id.org/rao#LLSST1">LLS ST1</a>
+   </li>
+   <li>
+      <a href="#Mocap" title="https://w3id.org/rao#Mocap">Mocap</a>
+   </li>
+   <li>
+      <a href="#Motor" title="https://w3id.org/rao#Motor">Motor</a>
+   </li>
+   <li>
+      <a href="#RobotArm" title="https://w3id.org/rao#RobotArm">Robot Arm</a>
+   </li>
+   <li>
+      <a href="#SKTransformation" title="https://w3id.org/rao#SKTransformation">Spatial Kinematics Transformation</a>
+   </li>
+   <li>
+      <a href="#SKTransformationStep" title="https://w3id.org/rao#SKTransformationStep">Spatial Kinematics Transformation Step</a>
+   </li>
+   <li>
+      <a href="#SpeedNoLoad" title="https://w3id.org/rao#SpeedNoLoad">Speed No Load</a>
+   </li>
+   <li>
+      <a href="#StaticTorque" title="https://w3id.org/rao#StaticTorque">Static Torque</a>
+   </li>
+   <li>
+      <a href="#TempLogger" title="https://w3id.org/rao#TempLogger">Temp Logger</a>
+   </li>
+   <li>
+      <a href="#TemperatureCondition" title="https://w3id.org/rao#TemperatureCondition">Temperature Condition</a>
+   </li>
+   <li>
+      <a href="#VoltageCondition" title="https://w3id.org/rao#VoltageCondition">Voltage Condition</a>
+   </li>
+</ul><iframe src="webvowl/index.html"></iframe> 
+</div>
+  
+
+<!--DESCRIPTION SECTION-->
+    <div id="description"><h2 id="desc" class="list">The Robot Arm use case Ontology (RAO): Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+
+<span class="markdown">The Robot Arm use case Ontology (RAO) extends the AI-DT Ontology (<a href="https://w3id.org/ado">https://w3id.org/ado</a>) with concepts specific to a robot arm use case (an AI-DT system for anomaly detection in robot arms), including description of robot arms and their components; specialised sensors and actuators together with their system properties and operating conditions; and use-case specific data transformations and their corresponding steps.</span></div>
+   
+
+<!--CROSSREF SECTION-->
+   <div id="crossref"><h2 id="crossreference" class="list">Cross-reference for The Robot Arm use case Ontology (RAO) classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by The Robot Arm use case Ontology (RAO).
+<div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
+ <h3 id="classes-headline" class="list">Classes</h3>
+ <ul class="hlist">
+  <li><a href="#DataAggretation" title="https://w3id.org/rao#DataAggretation">Data Aggregation</a></li>
+  <li><a href="#DataAggregationStep" title="https://w3id.org/rao#DataAggregationStep">Data Aggregation Step</a></li>
+  <li><a href="#DynamicTorque" title="https://w3id.org/rao#DynamicTorque">Dynamic Torque</a></li>
+  <li><a href="#EEF" title="https://w3id.org/rao#EEF">End Effector</a></li>
+  <li><a href="#IMU" title="https://w3id.org/rao#IMU">IMU</a></li>
+  <li><a href="#Joint" title="https://w3id.org/rao#Joint">Joint</a></li>
+  <li><a href="#LLSHT1" title="https://w3id.org/rao#LLSHT1">LLS HT1</a></li>
+  <li><a href="#LLSST1" title="https://w3id.org/rao#LLSST1">LLS ST1</a></li>
+  <li><a href="#Mocap" title="https://w3id.org/rao#Mocap">Mocap</a></li>
+  <li><a href="#Motor" title="https://w3id.org/rao#Motor">Motor</a></li>
+  <li><a href="#RobotArm" title="https://w3id.org/rao#RobotArm">Robot Arm</a></li>
+  <li><a href="#SKTransformation" title="https://w3id.org/rao#SKTransformation">Spatial Kinematics Transformation</a></li>
+  <li><a href="#SKTransformationStep" title="https://w3id.org/rao#SKTransformationStep">Spatial Kinematics Transformation Step</a></li>
+  <li><a href="#SpeedNoLoad" title="https://w3id.org/rao#SpeedNoLoad">Speed No Load</a></li>
+  <li><a href="#StaticTorque" title="https://w3id.org/rao#StaticTorque">Static Torque</a></li>
+  <li><a href="#TempLogger" title="https://w3id.org/rao#TempLogger">Temp Logger</a></li>
+  <li><a href="#TemperatureCondition" title="https://w3id.org/rao#TemperatureCondition">Temperature Condition</a></li>
+  <li><a href="#VoltageCondition" title="https://w3id.org/rao#VoltageCondition">Voltage Condition</a></li>
+ </ul>
+ <div class="entity" id="DataAggretation">
+  <h3>Data Aggregation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#DataAggretation</p>
+  <div class="comment">
+   <span class="markdown">Data aggregation (e.g., downsampling).</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/ado#DataTransformation" target="_blank" title="https://w3id.org/ado#DataTransformation">Data Transformation</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#SKTransformation" title="https://w3id.org/rao#SKTransformation">Spatial Kinematics Transformation</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="DataAggregationStep">
+  <h3>Data Aggregation Step<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#DataAggregationStep</p>
+  <div class="comment">
+   <span class="markdown">A step which specifies the data aggregation activity.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/ado#DataTransformationStep" target="_blank" title="https://w3id.org/ado#DataTransformationStep">Data Transformation Step</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#SKTransformationStep" title="https://w3id.org/rao#SKTransformationStep">Spatial Kinematics Transformation Step</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="DynamicTorque">
+  <h3>Dynamic Torque<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#DynamicTorque</p>
+  <div class="comment">
+   <span class="markdown">A twisting force that changes over time.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/systems/SystemProperty" target="_blank" title="http://www.w3.org/ns/ssn/systems/SystemProperty">System Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="EEF">
+  <h3>End Effector<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#EEF</p>
+  <div class="comment">
+   <span class="markdown">End-effector (the point of interaction with environment)</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/System" target="_blank" title="http://www.w3.org/ns/ssn/System">System</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="IMU">
+  <h3>IMU<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#IMU</p>
+  <div class="comment">
+   <span class="markdown">Inertial Measurement Unit (IMU)</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/Sensor" target="_blank" title="http://www.w3.org/ns/sosa/Sensor">Sensor</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#Mocap" title="https://w3id.org/rao#Mocap">Mocap</a> <sup class="type-c" title="class">c</sup>, <a href="#Motor" title="https://w3id.org/rao#Motor">Motor</a> <sup class="type-c" title="class">c</sup>, <a href="#TempLogger" title="https://w3id.org/rao#TempLogger">Temp Logger</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Joint">
+  <h3>Joint<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#Joint</p>
+  <div class="comment">
+   <span class="markdown">A structure where two parts are fitted together.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/System" target="_blank" title="http://www.w3.org/ns/ssn/System">System</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="LLSHT1">
+  <h3>LLS HT1<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#LLSHT1</p>
+  <div class="comment">
+   <span class="markdown">HT1 motor</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Motor" title="https://w3id.org/rao#Motor">Motor</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#LLSST1" title="https://w3id.org/rao#LLSST1">LLS ST1</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="LLSST1">
+  <h3>LLS ST1<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#LLSST1</p>
+  <div class="comment">
+   <span class="markdown">ST1 motor</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Motor" title="https://w3id.org/rao#Motor">Motor</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#LLSHT1" title="https://w3id.org/rao#LLSHT1">LLS HT1</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Mocap">
+  <h3>Mocap<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#Mocap</p>
+  <div class="comment">
+   <span class="markdown">A motion capture system</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/Sensor" target="_blank" title="http://www.w3.org/ns/sosa/Sensor">Sensor</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#IMU" title="https://w3id.org/rao#IMU">IMU</a> <sup class="type-c" title="class">c</sup>, <a href="#Motor" title="https://w3id.org/rao#Motor">Motor</a> <sup class="type-c" title="class">c</sup>, <a href="#TempLogger" title="https://w3id.org/rao#TempLogger">Temp Logger</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Motor">
+  <h3>Motor<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#Motor</p>
+  <div class="comment">
+   <span class="markdown">Smart servo</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/Actuator" target="_blank" title="http://www.w3.org/ns/sosa/Actuator">Actuator</a> <sup class="type-c" title="class">c</sup>, <a href="http://www.w3.org/ns/sosa/Sensor" target="_blank" title="http://www.w3.org/ns/sosa/Sensor">Sensor</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#LLSHT1" title="https://w3id.org/rao#LLSHT1">LLS HT1</a> <sup class="type-c" title="class">c</sup>, <a href="#LLSST1" title="https://w3id.org/rao#LLSST1">LLS ST1</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#IMU" title="https://w3id.org/rao#IMU">IMU</a> <sup class="type-c" title="class">c</sup>, <a href="#Mocap" title="https://w3id.org/rao#Mocap">Mocap</a> <sup class="type-c" title="class">c</sup>, <a href="#TempLogger" title="https://w3id.org/rao#TempLogger">Temp Logger</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="RobotArm">
+  <h3>Robot Arm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#RobotArm</p>
+  <div class="comment">
+   <span class="markdown">A programmable mechanical device that mimics a human arm.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/System" target="_blank" title="http://www.w3.org/ns/ssn/System">System</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SKTransformation">
+  <h3>Spatial Kinematics Transformation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#SKTransformation</p>
+  <div class="comment">
+   <span class="markdown">Coordinate transformation and homogeneous transformation (forward kinematics).</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/ado#DataTransformation" target="_blank" title="https://w3id.org/ado#DataTransformation">Data Transformation</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#DataAggretation" title="https://w3id.org/rao#DataAggretation">Data Aggregation</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SKTransformationStep">
+  <h3>Spatial Kinematics Transformation Step<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#SKTransformationStep</p>
+  <div class="comment">
+   <span class="markdown">A step which specifies the spatial and kinematics transforamtion step.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/ado#DataTransformationStep" target="_blank" title="https://w3id.org/ado#DataTransformationStep">Data Transformation Step</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#DataAggregationStep" title="https://w3id.org/rao#DataAggregationStep">Data Aggregation Step</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SpeedNoLoad">
+  <h3>Speed No Load<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#SpeedNoLoad</p>
+  <div class="comment">
+   <span class="markdown">The rotation speed of a motor, engine, or tool when it has no load attached.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/systems/SystemProperty" target="_blank" title="http://www.w3.org/ns/ssn/systems/SystemProperty">System Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="StaticTorque">
+  <h3>Static Torque<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#StaticTorque</p>
+  <div class="comment">
+   <span class="markdown">A twisting force that is applied to a stationary object and does not cause it to rotate.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/systems/SystemProperty" target="_blank" title="http://www.w3.org/ns/ssn/systems/SystemProperty">System Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="TempLogger">
+  <h3>Temp Logger<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#TempLogger</p>
+  <div class="comment">
+   <span class="markdown">Tempture sensor</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/Sensor" target="_blank" title="http://www.w3.org/ns/sosa/Sensor">Sensor</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#IMU" title="https://w3id.org/rao#IMU">IMU</a> <sup class="type-c" title="class">c</sup>, <a href="#Mocap" title="https://w3id.org/rao#Mocap">Mocap</a> <sup class="type-c" title="class">c</sup>, <a href="#Motor" title="https://w3id.org/rao#Motor">Motor</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="TemperatureCondition">
+  <h3>Temperature Condition<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#TemperatureCondition</p>
+  <div class="comment">
+   <span class="markdown">The temperature condition under which the sensor works.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/https/w3id.org/rao#">https://w3id.org/https/w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/systems/Condition" target="_blank" title="http://www.w3.org/ns/ssn/systems/Condition">Condition</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#VoltageCondition" title="https://w3id.org/rao#VoltageCondition">Voltage Condition</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="VoltageCondition">
+  <h3>Voltage Condition<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/rao#VoltageCondition</p>
+  <div class="comment">
+   <span class="markdown">The voltage condition under which the sensor works.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="https://w3id.org/rao#">https://w3id.org/rao#</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ssn/systems/Condition" target="_blank" title="http://www.w3.org/ns/ssn/systems/Condition">Condition</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#TemperatureCondition" title="https://w3id.org/rao#TemperatureCondition">Temperature Condition</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+</div>
+</div>
+</div>
+<div id="acknowledgments">
+<h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<p>
+The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Peroni</a> for developing <a href="http://www.essepuntato.it/lode">LODE</a>, a Live OWL Documentation Environment, which is used for representing the Cross Referencing Section of this document and <a href="https://w3id.org/people/dgarijo">Daniel Garijo</a> for developing <a href="https://github.com/dgarijo/Widoco">Widoco</a>, the program used to create the template used in this documentation.</p>
+</div>
+
+
+</div>
+</body>
+</html>
