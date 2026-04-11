@@ -31,16 +31,16 @@
         "value" : "rao",
         "type" : "label"
       } ],
-      "preferredNamespaceUri" : [ {
-        "identifier" : "preferredNamespaceUri",
-        "language" : "undefined",
-        "value" : "https://w3id.org/rao#",
-        "type" : "label"
-      } ],
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
         "value" : "1.0",
+        "type" : "label"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
         "type" : "label"
       } ],
       "title" : [ {
@@ -113,13 +113,13 @@
     "id" : "21",
     "type" : "owl:Class"
   }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
     "id" : "1",
     "type" : "owl:Class"
   }, {
     "id" : "13",
-    "type" : "owl:Class"
-  }, {
-    "id" : "16",
     "type" : "owl:Class"
   }, {
     "id" : "12",
@@ -484,6 +484,27 @@
     "id" : "21",
     "superClasses" : [ "17" ]
   }, {
+    "iri" : "https://w3id.org/rao#DataAggregation",
+    "baseIri" : "https://w3id.org/rao",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/rao#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "DataAggregation",
+      "undefined" : "Data Aggregation"
+    },
+    "comment" : {
+      "undefined" : "Data aggregation (e.g., downsampling)."
+    },
+    "id" : "16",
+    "superClasses" : [ "17" ]
+  }, {
     "iri" : "http://www.w3.org/ns/sosa/Sensor",
     "baseIri" : "http://www.w3.org/ns/sosa",
     "instances" : 0,
@@ -514,27 +535,6 @@
     },
     "id" : "13",
     "superClasses" : [ "6" ]
-  }, {
-    "iri" : "https://w3id.org/rao#DataAggretation",
-    "baseIri" : "https://w3id.org/rao",
-    "instances" : 0,
-    "annotations" : {
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "https://w3id.org/rao#",
-        "type" : "iri"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "DataAggretation",
-      "undefined" : "Data Aggregation"
-    },
-    "comment" : {
-      "undefined" : "Data aggregation (e.g., downsampling)."
-    },
-    "id" : "16",
-    "superClasses" : [ "17" ]
   }, {
     "iri" : "https://w3id.org/rao#TemperatureCondition",
     "baseIri" : "https://w3id.org/rao",
@@ -762,17 +762,17 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "43"
   }, {
-    "range" : "27",
+    "range" : "6",
     "domain" : "29",
     "attributes" : [ "object", "anonymous" ],
     "id" : "44"
   }, {
-    "range" : "0",
+    "range" : "27",
     "domain" : "29",
     "attributes" : [ "object", "anonymous" ],
     "id" : "45"
   }, {
-    "range" : "6",
+    "range" : "0",
     "domain" : "29",
     "attributes" : [ "object", "anonymous" ],
     "id" : "46"
@@ -782,12 +782,12 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "47"
   }, {
-    "range" : "0",
+    "range" : "6",
     "domain" : "27",
     "attributes" : [ "object", "anonymous" ],
     "id" : "48"
   }, {
-    "range" : "6",
+    "range" : "0",
     "domain" : "27",
     "attributes" : [ "object", "anonymous" ],
     "id" : "49"
@@ -802,13 +802,13 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "51"
   }, {
-    "range" : "4",
-    "domain" : "3",
+    "range" : "21",
+    "domain" : "16",
     "attributes" : [ "object", "anonymous" ],
     "id" : "52"
   }, {
-    "range" : "21",
-    "domain" : "16",
+    "range" : "4",
+    "domain" : "3",
     "attributes" : [ "object", "anonymous" ],
     "id" : "53"
   } ]

@@ -136,6 +136,19 @@
     
 
 
+    <!-- https://w3id.org/rao#DataAggregation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/rao#DataAggregation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ado#DataTransformation"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/rao#SKTransformation"/>
+        <rdfs:comment>Data aggregation (e.g., downsampling).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://w3id.org/rao#"/>
+        <rdfs:label>Data Aggregation</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/rao#DataAggregationStep -->
 
 
@@ -145,19 +158,6 @@
         <rdfs:comment>A step which specifies the data aggregation activity.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="https://w3id.org/rao#"/>
         <rdfs:label>Data Aggregation Step</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/rao#DataAggretation -->
-
-
-    <owl:Class rdf:about="https://w3id.org/rao#DataAggretation">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/ado#DataTransformation"/>
-        <owl:disjointWith rdf:resource="https://w3id.org/rao#SKTransformation"/>
-        <rdfs:comment>Data aggregation (e.g., downsampling).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://w3id.org/rao#"/>
-        <rdfs:label>Data Aggregation</rdfs:label>
     </owl:Class>
     
 

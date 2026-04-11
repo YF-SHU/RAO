@@ -63,6 +63,14 @@
 # https://w3id.org/ado#DataTransformationStep
 <https://w3id.org/ado#DataTransformationStep> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
+# https://w3id.org/rao#DataAggregation
+<https://w3id.org/rao#DataAggregation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/rao#DataAggregation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ado#DataTransformation> .
+<https://w3id.org/rao#DataAggregation> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#SKTransformation> .
+<https://w3id.org/rao#DataAggregation> <http://www.w3.org/2000/01/rdf-schema#comment> "Data aggregation (e.g., downsampling)." .
+<https://w3id.org/rao#DataAggregation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
+<https://w3id.org/rao#DataAggregation> <http://www.w3.org/2000/01/rdf-schema#label> "Data Aggregation" .
+# 
 # https://w3id.org/rao#DataAggregationStep
 <https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ado#DataTransformationStep> .
@@ -70,14 +78,6 @@
 <https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#comment> "A step which specifies the data aggregation activity." .
 <https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
 <https://w3id.org/rao#DataAggregationStep> <http://www.w3.org/2000/01/rdf-schema#label> "Data Aggregation Step" .
-# 
-# https://w3id.org/rao#DataAggretation
-<https://w3id.org/rao#DataAggretation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ado#DataTransformation> .
-<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/rao#SKTransformation> .
-<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#comment> "Data aggregation (e.g., downsampling)." .
-<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/rao#> .
-<https://w3id.org/rao#DataAggretation> <http://www.w3.org/2000/01/rdf-schema#label> "Data Aggregation" .
 # 
 # https://w3id.org/rao#DynamicTorque
 <https://w3id.org/rao#DynamicTorque> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

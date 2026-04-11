@@ -75,6 +75,15 @@
 <https://w3id.org/ado#DataTransformationStep> rdf:type owl:Class .
 
 
+###  https://w3id.org/rao#DataAggregation
+:DataAggregation rdf:type owl:Class ;
+                 rdfs:subClassOf <https://w3id.org/ado#DataTransformation> ;
+                 owl:disjointWith :SKTransformation ;
+                 rdfs:comment "Data aggregation (e.g., downsampling)." ;
+                 rdfs:isDefinedBy : ;
+                 rdfs:label "Data Aggregation" .
+
+
 ###  https://w3id.org/rao#DataAggregationStep
 :DataAggregationStep rdf:type owl:Class ;
                      rdfs:subClassOf <https://w3id.org/ado#DataTransformationStep> ;
@@ -82,15 +91,6 @@
                      rdfs:comment "A step which specifies the data aggregation activity." ;
                      rdfs:isDefinedBy : ;
                      rdfs:label "Data Aggregation Step" .
-
-
-###  https://w3id.org/rao#DataAggretation
-:DataAggretation rdf:type owl:Class ;
-                 rdfs:subClassOf <https://w3id.org/ado#DataTransformation> ;
-                 owl:disjointWith :SKTransformation ;
-                 rdfs:comment "Data aggregation (e.g., downsampling)." ;
-                 rdfs:isDefinedBy : ;
-                 rdfs:label "Data Aggregation" .
 
 
 ###  https://w3id.org/rao#DynamicTorque
